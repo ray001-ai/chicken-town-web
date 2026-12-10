@@ -42,9 +42,12 @@ export default function Home() {
           <a href="#contact" onClick={() => setMenuOpen(false)}>Contact</a>
         </div>
 
-        <a
-  href="tel:392"
+       
+<a
+  href="https://wa.me/23279942682"
   className="nav-order"
+  target="_blank"
+  rel="noopener noreferrer"
 >
   Order Now <ArrowRight size={16} />
 </a>
@@ -187,14 +190,16 @@ export default function Home() {
     />
   </div>
 
-  <a
-    href="https://wa.me/"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="menu-order-button"
-  >
-    ORDER NOW
-  </a>
+  
+<a
+  href="https://wa.me/23279942682"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="menu-order-button"
+>
+  ORDER NOW
+</a>
+
 </section>
 
 
