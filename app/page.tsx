@@ -22,27 +22,19 @@ type Meal = {
 };
 
 const menuImages: Meal[] = [
-  { id: "bbq-drumstick-55", src: "/images/menu/BBQ-Drumstick-55.jpeg", name: "BBQ Drumstick", price: 55 },
   { id: "bbq-drumsticks-55", src: "/images/menu/BBQ-Drumsticks-55.jpeg", name: "BBQ Drumsticks", price: 55 },
-  { id: "bbq-wings-meal-165", src: "/images/menu/BBQ-Wings-Meal-165-2.jpeg", name: "BBQ Wings Meal", price: 165 },
   { id: "bbq-wings-meal-165", src: "/images/menu/BBQ-Wings-Meal-165.jpeg", name: "BBQ Wings Meal", price: 165 },
-  { id: "classic-box-160", src: "/images/menu/Classic-Box-160-2.jpeg", name: "Classic Box", price: 160 },
   { id: "classic-box-160", src: "/images/menu/Classic-Box-160.jpeg", name: "Classic Box", price: 160 },
-  { id: "crispy-chips-50", src: "/images/menu/Crispy-Chips-50-2.jpeg", name: "Crispy Chips", price: 50 },
   { id: "crispy-chips-50", src: "/images/menu/Crispy-chips-50.jpeg", name: "Crispy Chips", price: 50 },
   { id: "ct-burger-95", src: "/images/menu/CT-Burger-95.jpeg", name: "CT Burger", price: 95 },
   { id: "ct-burger-combo-165", src: "/images/menu/CT-Burger-Combo-165-2.jpeg", name: "CT Burger Combo", price: 165 },
-  { id: "ct-burger-combo-165", src: "/images/menu/CT-Burger-Combo-165.jpeg", name: "CT Burger Combo", price: 165 },
   { id: "ct-salad-125", src: "/images/menu/CT-salad-125.jpeg", name: "CT Salad", price: 125 },
-  { id: "ct-wrap-110", src: "/images/menu/CT-Wrap-110-2.jpeg", name: "CT Wrap", price: 110 },
   { id: "ct-wrap-110", src: "/images/menu/CT-Wrap-110.jpeg", name: "CT Wrap", price: 110 },
-  { id: "ct-wrap-combo-165", src: "/images/menu/CT-Wrap-Combo-165-2.jpeg", name: "CT Wrap Combo", price: 165 },
   { id: "ct-wrap-combo-165", src: "/images/menu/CT-Wrap-Combo-165.jpeg", name: "CT Wrap Combo", price: 165 },
   { id: "drumstick-50", src: "/images/menu/Drumstick-50.jpeg", name: "Drumstick", price: 50 },
   { id: "family-meal-550", src: "/images/menu/Family-Meal-550.jpeg", name: "Family Meal", price: 550 },
   { id: "fried-rice-+-shredded-chicken-80", src: "/images/menu/Fried-Rice-+-Shredded-Chicken-80.jpeg", name: "Fried Rice + Shredded Chicken", price: 80 },
-  { id: "fried-rice-60", src: "/images/menu/Fried-Rice-60-2.jpeg", name: "Fried Rice", price: 60 },
-  { id: "fried-rice-60", src: "/images/menu/Fried-Rice-60.jpeg", name: "Fried Rice", price: 60 },
+  { id: "fried-rice-60", src: "/images/menu/Fried-Rice-60-.jpeg", name: "Fried Rice", price: 60 },
   { id: "fried-wings-meal-155", src: "/images/menu/Fried-Wings-Meal-155.jpeg", name: "Fried Wings Meal", price: 155 },
   { id: "frontline-burger-120", src: "/images/menu/Frontline-Burger-120.jpeg", name: "Frontline Burger", price: 120 },
   { id: "kontri-fowl-320", src: "/images/menu/Kontri-Fowl-320.jpeg", name: "Kontri Fowl", price: 320 },
@@ -50,9 +42,7 @@ const menuImages: Meal[] = [
   { id: "meal-deal-4-five-925", src: "/images/menu/Meal-Deal-4-five-925.jpeg", name: "Meal Deal 4 Five", price: 925 },
   { id: "meal-deal-4-ten-2299", src: "/images/menu/Meal-Deal-4-Ten-2299.jpeg", name: "Meal Deal 4 Ten", price: 2299 },
   { id: "nuggets-45", src: "/images/menu/Nuggets-45.jpeg", name: "Nuggets", price: 45 },
-  { id: "plaintain-60", src: "/images/menu/Plaintain-60-2.jpeg", name: "Plaintain", price: 60 },
   { id: "plaintain-60", src: "/images/menu/Plaintain-60.jpeg", name: "Plaintain", price: 60 },
-  { id: "snack-box-110", src: "/images/menu/Snack-box-110-2.jpeg", name: "Snack Box", price: 110 },
   { id: "snack-box-110", src: "/images/menu/Snack-Box-110.jpeg", name: "Snack Box", price: 110 },
 ];
 
@@ -60,12 +50,12 @@ const locations = [
   {
     name: "Aberdeen",
     image: "/locations/aberdeen.jpg",
-    phones: ["23275076523", "23233154375"],
+    phones: ["23275076523"],
   },
   {
     name: "Jui",
     image: "/locations/jui.jpg",
-    phones: ["23275076459", "23233155835"],
+    phones: ["23275076459"],
   },
   {
     name: "Lumley",
@@ -75,17 +65,17 @@ const locations = [
   {
     name: "Old Railway Line",
     image: "/locations/old-railway.jpg",
-    phones: ["23275076642", "23233154934"],
+    phones: ["23275076642"],
   },
   {
     name: "Wilberforce Street",
     image: "/locations/wilberforce.jpg",
-    phones: ["23275076437", "23233155406"],
+    phones: ["23275076437"],
   },
   {
     name: "Wilkinson Road",
     image: "/locations/wilkinson-road.jpg",
-    phones: ["23275076456", "23233422937"],
+    phones: ["23233422937"],
   },
 ];
 
@@ -542,14 +532,14 @@ export default function Home() {
                 </a>
 
                 <div className="branch-contacts">
-                  {location.phones.map((phone, i) => (
+                  {location.phones.map((phone) => (
                     <a
                       key={phone}
                       href={`https://wa.me/${phone}`}
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      WhatsApp {i + 1} <ArrowRight size={15} />
+                      WhatsApp <ArrowRight size={15} />
                     </a>
                   ))}
                 </div>
@@ -858,12 +848,12 @@ export default function Home() {
                   </h3>
 
                   <div className="branch-number-buttons">
-                    {location.phones.map((phone, index) => (
+                    {location.phones.map((phone) => (
                       <button
                         key={phone}
                         onClick={() => sendOrder(location.name, phone)}
                       >
-                        WhatsApp {index + 1} <ArrowRight size={15} />
+                        WhatsApp <ArrowRight size={15} />
                       </button>
                     ))}
                   </div>
